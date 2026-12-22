@@ -79,25 +79,21 @@
   $("services-heading").textContent = cfg.services.heading;
   $("services-intro").textContent = cfg.services.intro;
 
-  const tabGeneral = $("tab-general");
-  const tabNpe = $("tab-npe");
   const panelGeneral = $("panel-general");
   const panelNpe = $("panel-npe");
+  const npeBackBtn = $("npe-back-btn");
 
-  function activateServiceTab(target) {
+  function showServiceView(target) {
     const showNpe = target === "npe";
-    tabGeneral.classList.toggle("is-active", !showNpe);
-    tabGeneral.setAttribute("aria-selected", String(!showNpe));
-    panelGeneral.hidden = showNpe;
-
-    tabNpe.classList.toggle("is-active", showNpe);
-    tabNpe.setAttribute("aria-selected", String(showNpe));
-    panelNpe.hidden = !showNpe;
+    if (panelGeneral) panelGeneral.hidden = showNpe;
+    if (panelNpe) panelNpe.hidden = !showNpe;
   }
 
-  if (tabGeneral && tabNpe) {
-    tabGeneral.addEventListener("click", () => activateServiceTab("general"));
-    tabNpe.addEventListener("click", () => activateServiceTab("npe"));
+  if (npeBackBtn) {
+    npeBackBtn.addEventListener("click", () => {
+      showServiceView("general");
+      $("services").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
   }
 
   const specialtiesGrid = $("specialties-grid");
@@ -116,8 +112,10 @@
       btn.className = "card-tab-link";
       btn.textContent = "Learn more about NPE support →";
       btn.addEventListener("click", () => {
-        activateServiceTab("npe");
-        tabNpe.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        showServiceView("npe");
+        if (panelNpe) {
+          panelNpe.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
       });
       card.appendChild(btn);
     }

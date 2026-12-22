@@ -133,10 +133,11 @@
         <div class="container quote-inner reveal">
           <span class="quote-script" aria-hidden="true">a gentler pace</span>
           <blockquote class="editorial-quote">
-            “You don’t have to carry everything alone. Healing happens in a steady,
-            supportive space—one honest conversation at a time.”
+            “Being healed isn’t about feeling nothing. Being healed is about feeling
+            the appropriate emotions at the appropriate times and still being able to
+            come back to yourself.”
           </blockquote>
-          <p class="quote-meta">Best Day Counseling &nbsp;&middot;&nbsp; Virtual Care Across NJ &amp; PA</p>
+          <p class="quote-meta">Stephanie Foo &nbsp;&middot;&nbsp; <em>What My Bones Know</em></p>
         </div>
       </section>
 
@@ -152,50 +153,18 @@
             <p class="section-intro" id="services-intro"></p>
           </div>
 
-          <!-- Services Tab Switcher -->
-          <div class="services-tabs" role="tablist" aria-label="Service focus areas">
-            <button
-              type="button"
-              class="service-tab is-active"
-              id="tab-general"
-              role="tab"
-              aria-selected="true"
-              aria-controls="panel-general"
-            >
-              Areas of Focus
-            </button>
-            <button
-              type="button"
-              class="service-tab"
-              id="tab-npe"
-              role="tab"
-              aria-selected="false"
-              aria-controls="panel-npe"
-            >
-              Not-Parent Expected / Family DNA Surprises
-            </button>
-          </div>
-
-          <!-- Tab Panel 1: General Areas of Focus -->
-          <div
-            id="panel-general"
-            class="service-panel is-active"
-            role="tabpanel"
-            aria-labelledby="tab-general"
-          >
+          <!-- Panel 1: General Areas of Focus -->
+          <div id="panel-general" class="service-panel is-active">
             <div class="specialties-grid" id="specialties-grid"></div>
           </div>
 
-          <!-- Tab Panel 2: Dedicated NPE / Family DNA Surprises Spotlight -->
-          <div
-            id="panel-npe"
-            class="service-panel"
-            role="tabpanel"
-            aria-labelledby="tab-npe"
-            hidden
-          >
+          <!-- Panel 2: Dedicated NPE / Family DNA Surprises Spotlight (opened via card link) -->
+          <div id="panel-npe" class="service-panel" hidden>
             <div class="npe-card">
               <div class="npe-main">
+                <button type="button" id="npe-back-btn" class="npe-back-btn">
+                  &larr; Back to All Areas of Focus
+                </button>
                 <p class="npe-eyebrow" id="npe-eyebrow"></p>
                 <h3 class="npe-title" id="npe-title"></h3>
                 <p class="npe-lead" id="npe-lead"></p>

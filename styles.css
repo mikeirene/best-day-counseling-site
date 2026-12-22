@@ -877,6 +877,27 @@ a:hover {
   box-shadow: var(--shadow-soft);
 }
 
+.npe-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 18px;
+  padding: 0;
+  background: none;
+  border: none;
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--sage-dark);
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.npe-back-btn:hover {
+  color: var(--rose-dark);
+  transform: translateX(-3px);
+}
+
 .npe-eyebrow {
   margin: 0 0 6px;
   font-size: 0.78rem;
