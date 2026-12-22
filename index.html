@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Best Day Counseling | Alexis Irene, MA, LPC (NJ &amp; PA), NCC</title>
+    <meta
+      name="description"
+      content="Best Day Counseling offers warm, evidence-based virtual counseling across New Jersey and Pennsylvania with Alexis Irene, MA, LPC (NJ & PA), NCC."
+    />
+    <meta
+      property="og:title"
+      content="Best Day Counseling | Alexis Irene, MA, LPC (NJ & PA), NCC"
+    />
+    <meta
+      property="og:description"
+      content="Warm, grounded virtual counseling across New Jersey and Pennsylvania."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bestdaycounseling.org" />
+
+    <!-- Editorial Google Fonts: Cormorant Garamond (serif), Allura (cursive accents), DM Sans (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Toggleable, Dismissible "I'm Full" Top Announcement Bar (deep sage bookend) -->
+    <div id="availability-banner" class="availability-banner" role="status" hidden>
+      <a href="#contact" class="banner-link" aria-labelledby="availability-banner-text">
+        <div class="container banner-inner">
+          <p id="availability-banner-text"></p>
+        </div>
+      </a>
+      <button
+        type="button"
+        id="banner-close"
+        class="banner-close"
+        aria-label="Dismiss announcement"
+      >
+        &times;
+      </button>
+    </div>
+
+    <!-- Clean Sticky Header -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Best Day Counseling Home">
+          <span class="brand-name" id="brand-name">Best Day Counseling</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#rates">Rates &amp; Insurance</a>
+          <a href="#reading-recs">Reading Recs</a>
+          <a href="#contact" class="nav-cta">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Editorial Typography-Led Intro / Hero with Blush & Sage Color Framing -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-accent-band" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-frame">
+            <p class="script-eyebrow script-overlap" id="hero-eyebrow"></p>
+            <h1 class="hero-heading" id="hero-heading"></h1>
+            <div class="editorial-divider" aria-hidden="true"><span></span></div>
+            <p class="hero-subheadline" id="hero-subheadline"></p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary" id="hero-primary-cta"></a>
+              <a href="#services" class="btn btn-blush" id="hero-secondary-cta"></a>
+            </div>
+            <div class="hero-meta" id="hero-meta"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section (Single Headshot with Layered Sage & Blush Editorial Frame) -->
+      <section class="section section-white" id="about" aria-labelledby="about-heading">
+        <div class="container about-grid reveal">
+          <div class="about-media">
+            <div class="portrait-stack">
+              <div class="portrait-backdrop-sage" aria-hidden="true"></div>
+              <div class="portrait-backdrop-blush" aria-hidden="true"></div>
+              <div class="portrait-frame">
+                <img
+                  id="about-headshot"
+                  src="bdc_headshot.PNG"
+                  alt="Alexis Irene, MA, LPC (NJ & PA), NCC"
+                  loading="eager"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <div class="heading-lockup">
+              <p class="script-eyebrow script-overlap-left" id="about-eyebrow"></p>
+              <h2 class="section-heading" id="about-heading"></h2>
+            </div>
+            <p class="about-subheading" id="about-subheading"></p>
+            <div class="about-paragraphs" id="about-paragraphs"></div>
+            <dl class="about-highlights" id="about-highlights"></dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Editorial Sage Pull-Quote Band (Jaree-inspired full-bleed color rhythm) -->
+      <section class="quote-band" aria-label="Practice philosophy">
+        <div class="container quote-inner reveal">
+          <span class="quote-script" aria-hidden="true">a gentler pace</span>
+          <blockquote class="editorial-quote">
+            “You don’t have to carry everything alone. Healing happens in a steady,
+            supportive space—one honest conversation at a time.”
+          </blockquote>
+          <p class="quote-meta">Best Day Counseling &nbsp;&middot;&nbsp; Virtual Care Across NJ &amp; PA</p>
+        </div>
+      </section>
+
+      <!-- Services & Populations Served (Soft Blush-Tinted Band + NPE Tab) -->
+      <section class="section section-blush" id="services" aria-labelledby="services-heading">
+        <div class="container reveal">
+          <div class="section-header centered">
+            <div class="heading-lockup centered">
+              <p class="script-eyebrow script-overlap" id="services-eyebrow"></p>
+              <h2 class="section-heading" id="services-heading"></h2>
+            </div>
+            <div class="editorial-divider" aria-hidden="true"><span></span></div>
+            <p class="section-intro" id="services-intro"></p>
+          </div>
+
+          <!-- Services Tab Switcher -->
+          <div class="services-tabs" role="tablist" aria-label="Service focus areas">
+            <button
+              type="button"
+              class="service-tab is-active"
+              id="tab-general"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-general"
+            >
+              Areas of Focus
+            </button>
+            <button
+              type="button"
+              class="service-tab"
+              id="tab-npe"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-npe"
+            >
+              Not-Parent Expected / Family DNA Surprises
+            </button>
+          </div>
+
+          <!-- Tab Panel 1: General Areas of Focus -->
+          <div
+            id="panel-general"
+            class="service-panel is-active"
+            role="tabpanel"
+            aria-labelledby="tab-general"
+          >
+            <div class="specialties-grid" id="specialties-grid"></div>
+          </div>
+
+          <!-- Tab Panel 2: Dedicated NPE / Family DNA Surprises Spotlight -->
+          <div
+            id="panel-npe"
+            class="service-panel"
+            role="tabpanel"
+            aria-labelledby="tab-npe"
+            hidden
+          >
+            <div class="npe-card">
+              <div class="npe-main">
+                <p class="npe-eyebrow" id="npe-eyebrow"></p>
+                <h3 class="npe-title" id="npe-title"></h3>
+                <p class="npe-lead" id="npe-lead"></p>
+                <div class="npe-paragraphs" id="npe-paragraphs"></div>
+                <a href="#contact" class="btn btn-primary npe-cta" id="npe-cta"></a>
+              </div>
+              <div class="npe-sidebar">
+                <h4 class="sub-label" id="npe-themes-title"></h4>
+                <ul class="npe-themes-list" id="npe-themes-list"></ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="populations-panel">
+            <div class="populations-group">
+              <h3 class="sub-label" id="populations-title"></h3>
+              <ul class="pill-list" id="populations-list"></ul>
+            </div>
+            <div class="populations-divider" aria-hidden="true"></div>
+            <div class="populations-group">
+              <h3 class="sub-label" id="approaches-title"></h3>
+              <ul class="pill-list pill-list-sage" id="approaches-list"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Payment & Insurance (In-Network Insurance listed FIRST, before any pricing) -->
+      <section class="section section-white" id="rates" aria-labelledby="rates-heading">
+        <div class="container reveal">
+          <div class="section-header centered">
+            <div class="heading-lockup centered">
+              <p class="script-eyebrow script-overlap" id="rates-eyebrow"></p>
+              <h2 class="section-heading" id="rates-heading"></h2>
+            </div>
+            <div class="editorial-divider" aria-hidden="true"><span></span></div>
+            <p class="section-intro" id="rates-intro"></p>
+          </div>
+
+          <!-- In-Network Insurance Banner Card (Displayed before Pricing) -->
+          <div class="insurance-banner-card">
+            <div class="insurance-banner-header">
+              <h3 class="card-heading" id="in-network-heading"></h3>
+              <p class="insurance-banner-intro" id="in-network-intro"></p>
+            </div>
+            <ul class="insurance-plan-list" id="in-network-plans"></ul>
+          </div>
+
+          <div class="rates-grid">
+            <div class="info-card info-card-blush">
+              <h3 class="card-heading">Private Pay &amp; Session Rates</h3>
+              <dl class="fee-list" id="fee-list"></dl>
+              <p class="card-footnote" id="payment-methods"></p>
+            </div>
+
+            <div class="info-card info-card-sage">
+              <h3 class="card-heading" id="insurance-heading"></h3>
+              <div class="card-copy" id="insurance-paragraphs"></div>
+              <div class="gfe-box">
+                <p class="gfe-label">Good Faith Estimate</p>
+                <p class="gfe-text" id="gfe-text"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section (Moved before Reading Recs) -->
+      <section class="section section-cream" id="contact" aria-labelledby="contact-heading">
+        <div class="container contact-grid reveal">
+          <div class="contact-details">
+            <div class="heading-lockup">
+              <p class="script-eyebrow script-overlap-left" id="contact-eyebrow"></p>
+              <h2 class="section-heading" id="contact-heading"></h2>
+            </div>
+            <p class="contact-intro" id="contact-intro"></p>
+
+            <dl class="contact-info-list">
+              <div class="contact-info-item">
+                <dt>Email</dt>
+                <dd><a id="contact-email-link" href="mailto:alexis@bestdaycounseling.org"></a></dd>
+              </div>
+              <div class="contact-info-item">
+                <dt>Location</dt>
+                <dd id="contact-location"></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="contact-form-wrap">
+            <div class="contact-form-card">
+              <form id="contact-form" class="contact-form" novalidate>
+                <!-- Web3Forms hidden fields -->
+                <input type="hidden" name="access_key" id="web3forms-key" value="" />
+                <input type="hidden" name="subject" value="New Inquiry — Best Day Counseling" />
+                <input type="hidden" name="from_name" value="Best Day Counseling Website" />
+                <!-- Honeypot spam protection -->
+                <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" />
+
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="name">Full Name <span aria-hidden="true">*</span></label>
+                    <input id="name" name="name" type="text" required autocomplete="name" placeholder="Your name" />
+                  </div>
+
+                  <div class="form-field">
+                    <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                    <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" />
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="phone">Phone Number <span class="optional">(optional)</span></label>
+                    <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 123-4567" />
+                  </div>
+
+                  <div class="form-field">
+                    <label for="preferred_contact">Preferred Contact Method</label>
+                    <select id="preferred_contact" name="preferred_contact">
+                      <option value="Email">Email</option>
+                      <option value="Phone">Phone</option>
+                      <option value="Either">Either Email or Phone</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="message">How can I help? <span aria-hidden="true">*</span></label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    required
+                    placeholder="Share a brief general note (for example, whether you’re interested in a consultation and your general availability)."
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-rose btn-full" id="contact-submit">
+                  Send Message
+                </button>
+
+                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                <p class="privacy-note" id="contact-privacy-note"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reading Recs (Click-to-Expand Minimalist List on Soft Sage Band) -->
+      <section class="section section-sage-soft" id="reading-recs" aria-labelledby="books-heading">
+        <div class="container books-container reveal">
+          <div class="section-header centered books-header">
+            <div class="heading-lockup centered">
+              <p class="script-eyebrow script-overlap" id="books-eyebrow"></p>
+              <h2 class="section-heading" id="books-heading"></h2>
+            </div>
+            <div class="editorial-divider" aria-hidden="true"><span></span></div>
+            <p class="section-intro" id="books-intro"></p>
+
+            <div class="books-toggle-wrap">
+              <button
+                type="button"
+                id="books-toggle"
+                class="btn btn-books-toggle"
+                aria-expanded="false"
+                aria-controls="books-collapsible"
+              >
+                <span id="books-toggle-label">View Reading Recommendations</span>
+                <span class="toggle-icon" aria-hidden="true">+</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="books-collapsible" class="books-collapsible" hidden>
+            <div class="books-groups" id="books-groups"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Deep Sage Footer Bookend (mirrors top announcement bar, Jaree-inspired) -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-signoff">
+          <p class="footer-script">best days ahead</p>
+          <p class="footer-brand" id="footer-brand">Best Day Counseling</p>
+          <p class="footer-sub" id="footer-sub"></p>
+        </div>
+        <div class="footer-nav-col">
+          <nav class="footer-links" aria-label="Footer">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#rates">Rates &amp; Insurance</a>
+            <a href="#reading-recs">Reading Recs</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <p class="footer-copy">
+            &copy; <span id="footer-year"></span> Best Day Counseling LLC. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Soft-Pink Back-to-Top Button -->
+    <button
+      type="button"
+      id="back-to-top"
+      class="back-to-top"
+      aria-label="Back to top"
+      hidden
+    >
+      &uarr;
+    </button>
+
+    <script src="site-config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
