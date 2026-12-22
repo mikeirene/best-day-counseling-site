@@ -32,7 +32,7 @@ window.SITE_CONFIG = {
     headshotAlt: "Alexis Irene, MA, LPC (NJ & PA), NCC — Best Day Counseling",
     // Free Web3Forms key so the contact form emails alexis@bestdaycounseling.org.
     // Get a free key in 30 seconds at https://web3forms.com and paste it below:
-    web3formsAccessKey: "YOUR_WEB3FORMS_ACCESS_KEY",
+    web3formsAccessKey: "973b85d7-ec95-4ccb-98f7-71ecef937604",
   },
 
   // --------------------------------------------------------------------------
